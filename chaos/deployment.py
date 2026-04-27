@@ -1,0 +1,1 @@
+# Used for maintaining golden cluster state across tests
